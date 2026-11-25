@@ -1,6 +1,6 @@
 # GUCA2A/CA7/SST study - supplementary README
 
-CRC three-gene signature (GUCA2A/CA7/SST) study - supplementary materials and code for this study.
+CRC GUCA2A/CA7/SST differentiation-associated gene triad study - supplementary materials and code for this study.
 Generated 2026-09-10; last updated 2026-11-19 (added Tables S36-S37 and the post-review sensitivity scripts 14/14b; all numbers verified against the project archives).
 
 ## Correction notice: nested re-selection CV (2026-11)
