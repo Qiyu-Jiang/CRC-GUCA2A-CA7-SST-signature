@@ -1,6 +1,6 @@
-﻿# SUBMISSION_SUPP - supplementary package README
+# GUCA2A/CA7/SST study - supplementary README
 
-CRC three-gene signature (GUCA2A/CA7/SST) study - supplementary materials and code for journal upload.
+CRC three-gene signature (GUCA2A/CA7/SST) study - supplementary materials and code for this study.
 Generated 2026-09-10; last updated 2026-11-19 (added Tables S36-S37 and the post-review sensitivity scripts 14/14b; all numbers verified against the project archives).
 
 ## Correction notice: nested re-selection CV (2026-11)
@@ -26,14 +26,14 @@ repeated CV) are unaffected. Details: `Supplementary_Code/ANALYSIS_CORRECTION.md
 
 ## Supplementary document generation
 
-The journal-formatted `Supplementary_Materials_COMPLETE.docx` is generated from the CSVs in
+The assembled `Supplementary_Materials_COMPLETE.docx` is generated from the CSVs in
 `Supplementary_Tables/`:
 
 ```bash
 python Supplementary_Code/rebuild_supplementary_tables.py     --docx Supplementary_Materials_COMPLETE.docx --csv-dir Supplementary_Tables
 ```
 
-The submitted document carried abbreviated copies of nine per-sample tables (S3, S5, S7, S9, S11,
+An earlier version of the assembled document carried abbreviated copies of nine per-sample tables (S3, S5, S7, S9, S11,
 S12, S18, S27, S32, each labelled "Showing first N of M"), an S25 block placed after S29, and a
 caption/table mismatch around S6/S6b. The script restores the full tables, relocates S25, fixes
 S6/S6b and appends S38 (HPA protein-level evidence), so the docx and the CSVs cannot drift apart.
@@ -116,7 +116,7 @@ Python 3.13 (requests, openpyxl, pypdf). AutoDock Vina 1.2.7 standalone (downloa
 
 ## Citation
 
-If you use these materials, please cite the associated manuscript: "Loss of GUCA2A, CA7 and SST as a differentiation-associated candidate diagnostic signature in colorectal cancer" (under review).
+If you use these materials, please cite the associated manuscript: "Loss of the Differentiation-Associated GUCA2A/CA7/SST Gene Triad in Colorectal Cancer: A Comprehensive Multi-Cohort Characterization with Candidate Diagnostic Potential".
 
 Zenodo DOI: to be minted via the Zenodo-GitHub integration after the first release (v1.0.0 tag is prepared for this purpose).
 
