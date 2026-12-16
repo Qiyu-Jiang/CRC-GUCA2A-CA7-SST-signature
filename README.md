@@ -1,7 +1,7 @@
 # GUCA2A/CA7/SST study - supplementary README
 
 CRC GUCA2A/CA7/SST differentiation-associated gene triad study - supplementary materials and code for this study.
-Generated 2026-09-10; last updated 2026-11-19 (added Tables S36-S37 and the post-review sensitivity scripts 14/14b; all numbers verified against the project archives).
+Generated 2026-09-10; last updated 2026-12-16 (added Tables S23b, S41b and S44, Figure S17, and the reproducibility/readout reframing; all numbers verified against the project archives).
 
 ## Correction notice: nested re-selection CV (2026-11)
 
@@ -40,7 +40,7 @@ S6/S6b and appends S38 (HPA protein-level evidence), so the docx and the CSVs ca
 S9 and S11 are transposed (samples in rows, 150 x 21 and 150 x 29) for readability; the
 untransposed matrices remain available as the original CSV files.
 
-## Supplementary_Figures (16 figures)
+## Supplementary_Figures (17 figures)
 
 - Figure S1: PCA before/after ComBat batch correction (training cohort, top-2000 MAD genes)
 - Figure S2: ANN in-sample ROC (reproduction of the reported AUC 0.987)
@@ -58,13 +58,17 @@ untransposed matrices remain available as the original CSV files.
 - Figure S14: CellChat pathway-level communication difference, all 61 pathways
 - Figure S15: TCGA cross-platform performance of the fixed three-gene model (ROC/AUC summary)
 - Figure S16: GSEA running-enrichment plots for the three signature genes (KEGG c2.cp.kegg)
-## Supplementary_Tables (45 CSV files; S1–S43 + S6b/S33b complete as CSVs)
+- Figure S17: DSigDB drug-enrichment bubble plot for GUCA2A, CA7 and SST
+## Supplementary_Tables (48 CSV files; S1–S44 plus S6b/S23b/S33b/S41b complete as CSVs)
 - Table S38: HPA protein-level evidence
 - Table S39: genes selected within each of the 50 nested re-selection folds (median panel 24 genes)
 - Table S40: gene-selection frequency across the 50 nested folds (genes in >= 10 folds)
 - Table S41: post hoc ESTIMATE-based purity sensitivity (logFC unadjusted vs purity-adjusted, by cohort)
+- Table S41b: model-free within-cohort rank comparison (not purity-adjusted)
+- Table S44: molecular docking summary
  for the three signature genes (antibody IDs, reliability, normal-colon cell-type staining, CRC IHC counts) - new, added 2026-10-19
-- Table S23: Fully nested re-selection CV, held-out metrics (10 folds)
+- Table S23: Fully nested re-selection CV, held-out metrics (10 folds, historical)
+- Table S23b: Corrected 50-fold nested re-selection, per-fold AUC and triad selection
 - Table S24: Features selected within each fold of the nested re-selection CV
 - Table S28: Fixed-gene repeated CV summary (ANN 0.912 ± 0.011 / logistic 0.940 ± 0.003)
 - Table S29: Fixed-gene repeated CV, per-partition metrics (5 seeds)
